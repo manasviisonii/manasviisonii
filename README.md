@@ -18,11 +18,10 @@
 
 <p align="center">AI &amp; Data Analytics Intern at Deloitte India<br>B.Tech CSE (Data Science) · UPES '27</p>
 <p>
-  I’m a Data Science student who enjoys turning complex AI concepts into working systems.<br>
-  My work spans Generative AI, RAG and Computer Vision, from experiments to usable prototypes.<br>
-  I’m currently deep-diving into Agentic AI and LLM Evaluation, with a focus on reliable systems.
+  My curiosity lies in understanding intelligence beyond the interface — from the mathematics behind models to the architecture of AI systems.
+  I work across Generative AI, Machine Learning, RAG and Computer Vision, translating complex ideas into practical solutions.
+  Currently, I’m exploring Agentic AI, LLM architectures and model evaluation, with a focus on building intelligent, reliable and scalable systems.
 </p>
-
 <h3>Selected Work</h3>
 
 <p align="center">
