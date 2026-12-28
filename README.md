@@ -63,24 +63,17 @@
 
 <h3>Technical Stack</h3>
 
-<p align="center">
-  <img src="./profile-media-v11/technical-stack.gif" alt="Technical stack: Generative AI and Retrieval, ML, Deep Learning and NLP, Computer Vision, Data Science and Statistics, and Programming and Tools" width="100%">
-</p>
-
-<details>
 | Domain | Technologies & Expertise |
 |---|---|
 | **Generative AI & LLMs** | RAG · Prompt Engineering · Local LLM Inference · Ollama · Semantic Search · Vector Embeddings |
-| **Retrieval & Knowledge Systems** | FAISS · ChromaDB · Vector Indexing · Knowledge Graphs · Document Intelligence · Citation-Grounded Q&A |
-| **Machine Learning** | scikit-learn · Predictive Modelling · Feature Engineering · Supervised & Unsupervised Learning · Model Evaluation |
-| **Deep Learning & NLP** | TensorFlow · Keras · Transformers · CNNs · LSTMs · TF-IDF · TextRank · Extractive Summarisation |
-| **Computer Vision** | YOLOv8 · OpenCV · Object Detection · Multi-Object Tracking · IoU · Activity Analysis |
-| **Data Science & Analytics** | Pandas · NumPy · Statistical Inference · Hypothesis Testing · EDA · Power BI · Matplotlib · Seaborn |
-| **Languages & Application Development** | Python · Java · C · SQL · Flask · Streamlit · REST APIs |
-| **Databases & Developer Tools** | MySQL · MongoDB · Git · GitHub Actions · Linux · PyMuPDF · pdfplumber |
+| **Retrieval Systems** | FAISS · ChromaDB · Knowledge Graphs · Vector Indexing · Document Intelligence |
+| **Machine Learning** | scikit-learn · Predictive Modelling · Feature Engineering · Model Evaluation |
+| **Deep Learning & NLP** | TensorFlow · Keras · Transformers · CNNs · LSTMs · TextRank · TF-IDF |
+| **Computer Vision** | YOLOv8 · OpenCV · Object Detection · Multi-Object Tracking · Activity Analysis |
+| **Data & Analytics** | Pandas · NumPy · Statistical Inference · EDA · Power BI · Matplotlib · Seaborn |
+| **Programming & APIs** | Python · Java · C · SQL · Flask · Streamlit · REST APIs |
+| **Databases & Tools** | MySQL · MongoDB · Git · GitHub Actions · Linux · PyMuPDF |
 | **Currently Exploring** | Agentic AI · LangChain · LangGraph · MCP · Tool Calling · LLM Evaluation · LoRA |
-
-</details>
 
 <h3>Next in the Lab</h3>
 
