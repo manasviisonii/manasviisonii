@@ -68,14 +68,17 @@
 </p>
 
 <details>
-  <summary>Full Technical Toolkit</summary>
-
-  <p><strong>Generative AI &amp; Retrieval:</strong> LLMs, RAG, prompt engineering, embeddings, semantic search, FAISS, knowledge graphs, citation-grounded Q&amp;A, Ollama, chunking and context windows.</p>
-  <p><strong>Machine Learning:</strong> Supervised and unsupervised learning, regression, classification, clustering, feature engineering, model evaluation, scikit-learn.</p>
-  <p><strong>Deep Learning &amp; NLP:</strong> CNNs, RNNs, LSTMs, transformer fundamentals, TensorFlow, Keras, tokenisation, TF–IDF, TextRank and extractive summarisation.</p>
-  <p><strong>Computer Vision:</strong> YOLOv8, OpenCV, object detection, IoU, centroid matching, object tracking and rule-based anomaly detection.</p>
-  <p><strong>Data Science &amp; Statistics:</strong> Pandas, NumPy, EDA, data wrangling, hypothesis testing, correlation, covariance, precision, recall, F1, RMSE, Matplotlib, Seaborn, Power BI.</p>
-  <p><strong>Programming &amp; Tools:</strong> Python, Java, SQL, C, Flask, REST APIs, Streamlit, Git, Linux, MySQL, MongoDB and PyMuPDF.</p>
+| Domain | Technologies & Expertise |
+|---|---|
+| **Generative AI & LLMs** | RAG · Prompt Engineering · Local LLM Inference · Ollama · Semantic Search · Vector Embeddings |
+| **Retrieval & Knowledge Systems** | FAISS · ChromaDB · Vector Indexing · Knowledge Graphs · Document Intelligence · Citation-Grounded Q&A |
+| **Machine Learning** | scikit-learn · Predictive Modelling · Feature Engineering · Supervised & Unsupervised Learning · Model Evaluation |
+| **Deep Learning & NLP** | TensorFlow · Keras · Transformers · CNNs · LSTMs · TF-IDF · TextRank · Extractive Summarisation |
+| **Computer Vision** | YOLOv8 · OpenCV · Object Detection · Multi-Object Tracking · IoU · Activity Analysis |
+| **Data Science & Analytics** | Pandas · NumPy · Statistical Inference · Hypothesis Testing · EDA · Power BI · Matplotlib · Seaborn |
+| **Languages & Application Development** | Python · Java · C · SQL · Flask · Streamlit · REST APIs |
+| **Databases & Developer Tools** | MySQL · MongoDB · Git · GitHub Actions · Linux · PyMuPDF · pdfplumber |
+| **Currently Exploring** | Agentic AI · LangChain · LangGraph · MCP · Tool Calling · LLM Evaluation · LoRA |
 
 </details>
 
